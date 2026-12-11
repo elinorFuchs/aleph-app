@@ -3,36 +3,105 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Aleph · אָלֶף</title>
+<title>אלף – אפליקציה ללימוד כתיבת אותיות אלף בית ומספרים לילדים (אנדרואיד)</title>
+<meta name="description" content="כתיבת אותיות אלף בית ומספרים באצבע – לגן חובה, ראשית קריאה והכנה לכיתה א׳. לילדות וילדים בגילי 3–6, בלי פרסומות ובלי מנוי.">
+<link rel="canonical" href="https://elinorfuchs.github.io/aleph-app/">
+<link rel="alternate" hreflang="he" href="https://elinorfuchs.github.io/aleph-app/">
+<link rel="alternate" hreflang="en" href="https://elinorfuchs.github.io/aleph-app/en/">
+<link rel="alternate" hreflang="x-default" href="https://elinorfuchs.github.io/aleph-app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="אלף – לומדים לכתוב אותיות אלף בית ומספרים באצבע">
+<meta property="og:description" content="אפליקציה ללימוד אלף בית, כתיבת אותיות, מספרים וראשית קריאה לגילי 3–6. בלי פרסומות.">
+<meta property="og:image" content="https://elinorfuchs.github.io/aleph-app/assets/shots/home.webp">
+<meta property="og:url" content="https://elinorfuchs.github.io/aleph-app/">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="assets/film.css">
-<style>
-/* The home page in the app's soap-film style (2026-11-13): the rainbow sky, the icon in a bubble. */
-body::before { content: ""; position: fixed; inset: 0; z-index: 0; background: url("assets/sky-tall.jpg") center top / cover no-repeat; }
-@media (min-aspect-ratio: 1/1) { body::before { background-image: url("assets/sky-wide.jpg"); } }
-body { min-height: 100vh; min-height: 100dvh; display: grid; }
-main { margin: auto; max-width: 42rem; padding-block: 48px; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px));
-  display: grid; justify-items: center; text-align: center; gap: 14px; }
-.icon { width: 132px; height: 132px; display: grid; place-items: center; margin-bottom: 6px; }
-.icon img { width: 98px; height: 98px; border-radius: 50%; display: block; }
-h1 { margin: 0; font-size: clamp(2.4rem, 9vw, 3.4rem); line-height: 1.1; color: var(--ink); }
-p { margin: 0; font-size: 1.15rem; }
-.links { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 12px; }
-.links a { display: flex; justify-content: center; align-items: center; width: min(22rem, calc(100vw - 40px)); max-width: 100%; min-height: 46px; padding: 0 22px; border-radius: 999px; text-decoration: none; color: var(--ink); font-size: 1rem; }
-@media (prefers-reduced-motion: no-preference) {
-  .icon { animation: float 6.5s ease-in-out infinite; }
-  @keyframes float { 50% { transform: translateY(-6px) rotate(1.2deg); } }
-}
-@media print { body::before { display: none; } .icon { animation: none; } }
-</style>
+<link rel="stylesheet" href="assets/home.css">
 <script src="assets/film.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"אלף · Aleph","operatingSystem":"Android","applicationCategory":"EducationalApplication","inLanguage":"he","url":"https://elinorfuchs.github.io/aleph-app/","downloadUrl":"https://play.google.com/store/apps/details?id=com.alephkids.aleph","typicalAgeRange":"3-6","offers":{"@type":"Offer","price":"0","priceCurrency":"ILS"},"description":"אפליקציה ללימוד אלף בית, כתיבת אותיות, מספרים וראשית קריאה לילדות וילדים בגילי 3–6."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"לאיזה גיל מתאימה האפליקציה?","acceptedAnswer":{"@type":"Answer","text":"לילדות וילדים בגילי 3–6, מהצעדים הראשונים בגן ועד ההכנה לכיתה א׳."}},
+{"@type":"Question","name":"יש גרסה לאייפון?","acceptedAnswer":{"@type":"Answer","text":"כרגע \"אלף\" זמינה למכשירי אנדרואיד (טלפונים וטאבלטים) בלבד."}},
+{"@type":"Question","name":"צריך חיבור לאינטרנט?","acceptedAnswer":{"@type":"Answer","text":"לא. אחרי ההורדה אפשר לשחק ולתרגל גם בלי חיבור לאינטרנט."}},
+{"@type":"Question","name":"איך מתבצע לימוד כתיבת האותיות באפליקציה?","acceptedAnswer":{"@type":"Answer","text":"בתרגול כתיבת אותיות בדפוס ובכתב יד, חצים מציעים כיוון נוח להתחלה ולהמשך בהתאם לתוכנית הלימודים, ורמז עדין עוזר ברגע של קושי. בנוסף, משחקי \"אות פותחת\" מזמינים להקשיב למילה ולגלות באיזו אות היא מתחילה."}}
+]}
+</script>
 </head>
 <body>
 <main>
-  <span class="icon" data-film="round"><img src="icon.png" alt="" width="98" height="98"></span>
-  <h1>אָלֶף · Aleph</h1>
-  <p>כל אות מגלה עולם.</p>
-  <p class="links"><a href="https://www.instagram.com/alephkidsapp/" data-film="cap" data-fill=".4">לתוכן ועדכונים: עקבו אחרינו באינסטגרם</a><a href="privacy/#he" data-film="cap" data-fill=".4">מדיניות פרטיות</a><a href="privacy/#en" lang="en" data-film="cap" data-fill=".4">Privacy policy</a></p>
+  <header class="hero">
+    <span class="icon" data-film="round"><img src="icon.png" alt="" width="98" height="98"></span>
+    <p class="brand">אָלֶף · Aleph</p>
+    <h1>ללמוד לכתוב אותיות אלף בית ומספרים באצבע – בלי פרסומות</h1>
+    <p class="lead">כתיבת אותיות אלף בית ומספרים באצבע – לגן חובה, ראשית קריאה והכנה לכיתה א׳</p>
+    <div class="cta">
+      <a class="btn" data-film="cap" data-fill=".5" href="https://play.google.com/store/apps/details?id=com.alephkids.aleph&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhome_he">להורדה ב־Google Play</a>
+      <p class="note">זמינה כרגע לאנדרואיד בלבד</p>
+    </div>
+  </header>
+
+  <ul class="shots" aria-label="צילומי מסך מהאפליקציה">
+    <li><img src="assets/shots/home.webp" width="168" height="336" alt="מסך הבית של אלף: אותיות, מספרים ואות פותחת"></li>
+    <li><img src="assets/shots/opening-letter.webp" width="168" height="336" alt="משחק אות פותחת: באיזו אות מתחילה המילה גיטרה?" loading="lazy"></li>
+    <li><img src="assets/shots/numbers.webp" width="168" height="336" alt="כתיבת המספר 4 באצבע בעולם הפרחים" loading="lazy"></li>
+    <li><img src="assets/shots/autumn.webp" width="168" height="336" alt="כתיבת האות ב בעולם היער" loading="lazy"></li>
+    <li><img src="assets/shots/candy.webp" width="168" height="336" alt="כתיבת האות פ בעולם הממתקים" loading="lazy"></li>
+    <li><img src="assets/shots/space.webp" width="168" height="336" alt="כתיבת האות צ בעולם החלל" loading="lazy"></li>
+  </ul>
+
+  <section class="card" data-film="panel">
+    <h2>אפליקציה ללימוד אותיות לילדים</h2>
+    <p>"אלף" היא אפליקציה חווייתית ללימוד אלף בית, כתיבת אותיות, מספרים וראשית קריאה, שפותחה באהבה עבור ילדות וילדים בגילי 3–6. כשכותבים כל אות באצבע, המסך מתעורר לחיים ונחשף עולם קסום ומונפש: מעמקי הים, גן פורח, יער מסתורי, חלל חיצוני ועוד. האפליקציה מותאמת לגיל הגן ולגן חובה, ומשמשת הכנה לכיתה א׳.</p>
+    <p>בנינו את "אלף" מתוך מחשבה על הילדים של כולנו. אנחנו שמים דגש על תוכן לימודי איכותי, שמשתלב עם עיצוב מוקפד, אנימציה מרהיבה וחוויית משחק ללא פשרות. האפליקציה שלנו ממשיכה לצמוח ולהתפתח כל הזמן, עם עולמות חדשים ודרכים יצירתיות ללמוד.</p>
+  </section>
+
+  <section class="card" data-film="panel">
+    <h2>מה מחכה לכם באפליקציה?</h2>
+    <ul>
+      <li>כל האלף בית: היכרות עם 27 צורות האותיות (22 אותיות ו־5 אותיות סופיות) – בדפוס ובכתב יד.</li>
+      <li>הדרכת כתיבה חכמה ותומכת: כיווני כתיבה מומלצים לפי תוכנית הלימודים, עם חצים המראים מאיפה מתחילים ולאן ממשיכים, וסיוע עדין בכל פעם שנתקעים, בקצב של כל ילד וילדה.</li>
+      <li>לומדים מספרים: כתיבה והיכרות עם המספרים מ־0 עד 50 באותה דרך חווייתית.</li>
+      <li>צעד ראשון לקריאה: משחק "אות פותחת" שבו שומעים מילה ומגלים באיזו אות היא מתחילה.</li>
+      <li>חוויה אישית ומרגשת: בסוף מסלול האותיות, כל ילדה וילד יכתבו את השם שלהם!</li>
+      <li>עולמות מתחלפים: כל קבוצת אותיות חושפת עולם ויזואלי חדש ומרתק.</li>
+      <li>עידוד וחיזוק חיובי: מפת התקדמות מרהיבה וקבלת 1 עד 3 כוכבים על כל אות, לעידוד הלמידה וההתנסות.</li>
+    </ul>
+  </section>
+
+  <section class="card" data-film="panel">
+    <h2>בראש שקט – במיוחד להורים</h2>
+    <ul>
+      <li>אזור הורים מוגן המציג את נתוני ההתקדמות: מה כבר נלמד ואילו שלבים מאתגרים יותר.</li>
+      <li>פרטיות מעל הכל: בלי פרסומות, ללא הרשמה וללא מעקב. שום מידע לא יוצא מהטלפון שלכם.</li>
+      <li>תמיד זמין: אפשר לשחק וליהנות גם ללא חיבור לאינטרנט.</li>
+    </ul>
+  </section>
+
+  <section class="card" data-film="panel">
+    <h2>כמה זה עולה?</h2>
+    <p>אפשר להתחיל בחינם – העולמות הראשונים פתוחים להתנסות שלכם. את כל התכנים פותחים בתשלום חד־פעמי של 34.90 ש״ח, במחיר של חוברת עבודה אחת, בלי מנוי ובלי פרסומות. אנחנו ממשיכים להוסיף ולחדש תכנים איכותיים לאורך הדרך.</p>
+  </section>
+
+  <section class="card faq" data-film="panel">
+    <h2>שאלות נפוצות</h2>
+    <details><summary>לאיזה גיל מתאימה האפליקציה?</summary><p>לילדות וילדים בגילי 3–6, מהצעדים הראשונים בגן ועד ההכנה לכיתה א׳.</p></details>
+    <details><summary>יש גרסה לאייפון?</summary><p>כרגע "אלף" זמינה למכשירי אנדרואיד (טלפונים וטאבלטים) בלבד.</p></details>
+    <details><summary>צריך חיבור לאינטרנט?</summary><p>לא. אחרי ההורדה אפשר לשחק ולתרגל גם בלי חיבור לאינטרנט.</p></details>
+    <details><summary>איך מתבצע לימוד כתיבת האותיות באפליקציה?</summary><p>בתרגול כתיבת אותיות בדפוס ובכתב יד, חצים מציעים כיוון נוח להתחלה ולהמשך בהתאם לתוכנית הלימודים, ורמז עדין עוזר ברגע של קושי. בנוסף, משחקי "אות פותחת" מזמינים להקשיב למילה ולגלות באיזו אות היא מתחילה.</p></details>
+  </section>
+
+  <div class="cta">
+    <a class="btn" data-film="cap" data-fill=".5" href="https://play.google.com/store/apps/details?id=com.alephkids.aleph&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhome_he">להורדה ב־Google Play</a>
+  </div>
+
+  <nav class="foot">
+    <a href="https://www.instagram.com/alephkidsapp/" data-film="cap" data-fill=".4">לתוכן ועדכונים מאיתנו – עקבו אחרינו באינסטגרם</a>
+    <a href="privacy/#he" data-film="cap" data-fill=".4">מדיניות פרטיות</a>
+    <a href="en/" lang="en" data-film="cap" data-fill=".4">English</a>
+  </nav>
 </main>
 </body>
 </html>
